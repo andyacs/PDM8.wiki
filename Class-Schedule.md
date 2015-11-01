@@ -12,12 +12,12 @@ Monday | Wednesday
 11/30: Personas & Empathy Maps  | 12/2: Features & User Stories  
 12/7: _**Mid-Course Presentation**_ | 12/9: Wireframing & Storyboarding 
 **UNIT 4: Business Fundamentals** | 
-12/14: Metrics   | 12/16: Product Roadmap  _**Guest Lecturer**_
+12/14: Metrics   | 12/16: Product Roadmap 
 **UNIT 5: Communicating with Stakeholders** |
 12/21: Pricing & Financial Modeling   | 12/23: **CHRISTMAS - NO CLASS**
 12/28: Technology for Product Managers | 12/30: Project Management & Product Specs 
 1/4: Go-To-Market Strategy and Product Marketing 
 **UNIT 6 Presentations & Next Steps** |
-  | 1/6: Presenting your Product 
+| 1/6: Presenting your Product 
 1/11: Moving forward on your PM Path | 1/13: Open Lab
 1/18: _**Final Presentations**_ | 1/20: _**Final Presentations**_
