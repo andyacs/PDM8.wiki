@@ -1,6 +1,6 @@
 # First things First
 * **Pick a project idea** for the class. This essay by Paul Graham, ["How to Get Startup Ideas"](http://paulgraham.com/startupideas.html) will help. 
-* Once you receive an email invitation from Slack, join our "gadc-pdm8" team and add your photo.
+* Once you receive an email invitation from [Slack](https://www.slack.com), join our "gadc-pdm8" team and add your photo.
 * Review course dates and advise instructors of planned missed days. (No more than 4 absentees for the course in order to earn certificate of completion.)
 * Create an account on the [Github] (https://github.com) website. This will allow you to stay up to-date on the added course documentation that the instructors will post on the [Github PDM8 Repository] (https://github.com/andyacs/PDM8).
 * Review course outline and get ready for the grand adventure of product management. 
