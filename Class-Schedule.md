@@ -15,7 +15,7 @@ Monday | Wednesday
 12/14: Metrics   | 12/16: Product Roadmap 
 12/21: Pricing & Financial Modeling   | 12/23: **CHRISTMAS - NO CLASS**
 12/28: Technology for Product Managers | 12/30: Project Management & Product Specs 
-1/4: Go-To-Market Strategy and Product Marketing 
+1/4: Go-To-Market Strategy and Product Marketing |
 **UNIT 5 Presentations & Next Steps** |
 | 1/6: Presenting your Product 
 1/11: Moving forward on your PM Path | 1/13: Open Lab
