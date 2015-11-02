@@ -6,7 +6,7 @@
 * Wrap up: Slack tour, Github overview, Submission Forms
 
 ##Slides:
-* [Class 1 Slides](https://github.com/idrmiller/PDM7/blob/master/slides/Class%201%20-%20Intro%20to%20PM.pdf)
+* [Class 1 Slides](https://github.com/andyacs/PDM8/blob/master/slides/Class%201%20-%20Intro%20to%20Product%20Management.pdf)
 
 ##Homework:
 * Reading:
