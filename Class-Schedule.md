@@ -19,4 +19,4 @@ Monday | Wednesday
 **UNIT 5 Presentations & Next Steps** |
 | 1/6: Presenting your Product 
 1/11: Moving forward on your PM Path | 1/13: _**Final Presentations**_
-1/18: _**MLK DAY - NO CLASS**_ | 1/20: _**Final Presentations**_
+1/18: **MLK DAY - NO CLASS**_ | 1/20: _**Final Presentations**_
