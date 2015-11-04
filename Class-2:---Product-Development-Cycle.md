@@ -4,7 +4,7 @@
 * Product Development Process
 
 ##Class Slides
-* [Class Slides](https://github.com/idrmiller/PDM7/blob/master/slides/Class%202%20-Product%20Dev%20Cycle.pdf)
+* [Class Slides](https://github.com/andyacs/PDM8/blob/master/slides/Class%202%20-%20Product%20Development%20Cycle.pptx)
 
 ##Homework:
   * [Six Myths of product development](https://hbr.org/2012/05/six-myths-of-product-development)
