@@ -5,8 +5,8 @@ Monday | Wednesday
 **UNIT 1: Product Management Fundamentals** |
 11/2: Introduction to Product Management | 11/4: The Product Development Process
 **UNIT 2: Getting to Product/Market Fit** | 
-11/9: Testing & Validating/Minimum Viable Product  | 1/11: **VETERANS DAY - NO CLASS**
-11/16: Customer Development   | 11/18: Business Model Design 
+11/9: Customer Development | 1/11: **VETERANS DAY - NO CLASS**
+11/16: Testing & Validating/Minimum Viable Product  | 11/18: Business Model Design 
 11/23:  Market Research | 11/25:  **THANKSGIVING - NO CLASS**
 **UNIT 3: UX Design** | 
 11/30: Personas & Empathy Maps  | 12/2: Features & User Stories  
