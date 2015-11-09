@@ -4,7 +4,7 @@
 * Interviewing Users
 
 ##Class Slides
-* [Class Slides](https://github.com/idrmiller/PDM7/blob/master/slides/Class%204%20-%20Customer%20Development.pdf)
+* [Class Slides](https://github.com/andyacs/PDM8/blob/master/slides/Class%203%20-%20Customer%20Development.pdf)
 
 ###Homework:
 * Activity:
