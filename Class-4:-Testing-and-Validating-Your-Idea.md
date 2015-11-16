@@ -3,10 +3,8 @@
 * Identify different types of MVPs and their practical applications.
 * How to apply learnings from a MVP to establish product-market fit.
 
-<!--
 ##Class Slides
-[Class Slides](https://github.com/idrmiller/PDM7/blob/master/slides/Class%203%20-%20Testing%20%26%20Validating%20MVP.pdf)
--->
+[Class Slides](https://github.com/andyacs/PDM8/blob/master/slides/Class%204%20-%20Testing%20%26%20Validating%20MVP.pdf)
 
 ##Homework
 Begin thinking about the MVP you would design for your product:
