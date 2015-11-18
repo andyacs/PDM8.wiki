@@ -7,7 +7,7 @@
 * [Class Slides](https://github.com/andyacs/PDM8/blob/master/slides/Class%205%20-%20Business%20Model%20Design.pdf)
 
 ##Homework
-* Attempt to fill out the traditional and lean canvases for your product. Ask yourself:
+* Fill out the Lean Business Model canvas (we'll be sharing examples at the next class). Ask yourself:
   * What truly is my unfair advantage? If I don't have one now, how do I acquire one?
   * What are the biggest holes in my business model? How can I validate these through customer research and my MVP?
 
