@@ -9,7 +9,6 @@
 
 ###Homework
 * Create user stories for your product
-* Job Stories - Jobs to be Done
 * Prioritize your stories into the top 3
 * Work on your mid-term!
 
