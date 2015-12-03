@@ -5,7 +5,7 @@
 * Prioritization
 
 ###Class Slides
-* [Class Slides](https://github.com/idrmiller/PDM7/blob/master/slides/Class%208%20-%20Features%20and%20User%20Stories.pdf)
+* [Class Slides](https://github.com/andyacs/PDM8/blob/master/slides/Class%208%20-%20Features%20and%20User%20Stories.pdf)
 
 ###Homework
 * Create user stories for your product
