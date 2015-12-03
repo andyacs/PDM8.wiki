@@ -8,9 +8,10 @@
 * [Class Slides](https://github.com/andyacs/PDM8/blob/master/slides/Class%208%20-%20Features%20and%20User%20Stories.pdf)
 
 ###Homework
-* Create user stories for your product
-* Prioritize your stories into the top 3
-* Work on your mid-term!
+* Create user stories for each of the features you would include in your MVP.
+* Prioritize these user stories and highlight any dependencies.
+* Work on your mid-term (you don't need to have User Stories in your mid-term)
+* Extra Credit: If you are having trouble writing user stories for your own product, try writing a few for a product that you are already familiar with so you can practice describing the functionality. Here are some sample user stories for process of requesting a ride on Uber.
 
 ###Reading
 * [Video on Job Stories](https://www.youtube.com/watch?v=f84LymEs67Y) - Great example from the author of Innovators Dilemma, Clayton M. Christensen 
