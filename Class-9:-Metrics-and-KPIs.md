@@ -4,7 +4,7 @@
 * Tools and Resources
 
 ###Class Slides
-* [Class Slides](https://github.com/idrmiller/PDM7/blob/master/slides/Class%2010%20-%20Metrics.pdf)
+* [Class Slides](https://github.com/andyacs/PDM8/blob/master/slides/Class%2010%20-%20Metrics.pdf)
 
 ###Homework
 * What is your "One Metric That Matters" and why?
