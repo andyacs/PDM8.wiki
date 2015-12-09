@@ -10,9 +10,9 @@ Monday | Wednesday
 11/23:  Market Research | 11/25:  **THANKSGIVING - NO CLASS**
 **UNIT 3: UX Design** | 
 11/30: Personas & Empathy Maps  | 12/2: Features & User Stories  
-12/7: _**Mid-Course Presentation**_ | 12/9: Wireframing & Storyboarding 
+12/7: _**Mid-Course Presentation**_ | 12/9: Metrics and KPI's
 **UNIT 4: Business Fundamentals** | 
-12/14: Metrics   | 12/16: Product Roadmap 
+12/14: Wireframing & Storyboarding  | 12/16: Product Roadmap 
 12/21: Pricing & Financial Modeling   | 12/23: **CHRISTMAS - NO CLASS**
 12/28: Technology for Product Managers | 12/30: Project Management & Product Specs 
 1/4: Go-To-Market Strategy and Product Marketing |
