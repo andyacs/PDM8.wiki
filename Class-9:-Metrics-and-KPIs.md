@@ -1,4 +1,4 @@
-##Class 10: Metrics and KPIs
+##Class 9: Metrics and KPIs
 * Product Metrics and KPIs
 * Customer funnel and 'AARRR' metrics
 * Tools and Resources
