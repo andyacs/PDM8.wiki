@@ -1,4 +1,4 @@
-##Class 9: Wireframes and Story Boards
+##Class 10: Wireframes and Story Boards
 * Building Wireframes
 * Constructing Story Boards
 * Best Practices 
