@@ -4,7 +4,7 @@
 * Constructing Your Financial Model
 
 ###Class Slides
-* [Class Slides](https://github.com/idrmiller/PDM7/blob/master/slides/Class%2012%20-%20FInancial%20Modeling%20with%20Konrad%20Waliszewski.pdf)
+* [Class Slides](https://github.com/andyacs/PDM8/blob/master/slides/Class%2011%20-%20Pricing%20%26%20Financial%20Modeling.pdf)
 
 ###Homework
 * Start putting together your basic financial model:
