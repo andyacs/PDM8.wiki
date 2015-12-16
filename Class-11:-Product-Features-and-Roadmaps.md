@@ -1,21 +1,30 @@
-##Class 11: Product Roadmaps  
-* Product Roadmaps
-* Project Timelines
+##Class 11: Pricing and Financial Modeling
+* Essentials of Financial Models
+* Key Variables and Assumptions
+* Constructing Your Financial Model
 
 ###Class Slides
-* [Class Slides](https://github.com/idrmiller/PDM7/blob/master/slides/PDM%2013%20-%20Product%20Roadmap.pdf)
+* [Class Slides](https://github.com/idrmiller/PDM7/blob/master/slides/Class%2012%20-%20FInancial%20Modeling%20with%20Konrad%20Waliszewski.pdf)
 
 ###Homework
-* Create a perspective roadmap for your product that goes 3-5 iterations in the future.
+* Start putting together your basic financial model:
+  * Clearly highlight assumptions vs calculated fields vs known facts
+  * Include key AARRR metrics within your model.
+  * Test multiple scenarios: how do the best and worst case scenarios effect how you think about your product? Does anything change in terms of what metrics matter the most?
 
 ###Reading
-* [Product Roadmap by Mind the product](http://www.mindtheproduct.com/2013/06/ask-a-product-manager-effective-product-roadmaps/)
-* [Types of Roadmaps](http://www.mii.lt/files/product_roadmap_white_paper.pdf)
-* [Good Read on Product Roadmaps](http://www.svpg.com/product-roadmaps/)
-* [HOW PANDORA'S 40 ENGINEERS NABBED 70 MILLION MONTHLY USERS](http://www.fastcompany.com/3026201/lessons-learned/how-pandoras-40-engineers-nabbed-70-million-monthly-users)
+* [Startups, Throw Out Your Financial Models: The Argument For Lean Modeling](http://www.forbes.com/sites/jjcolao/2013/02/21/startups-throw-out-your-financial-models-the-argument-for-lean-modeling/) - Guest article by Konrad in Forbes about Financial Modeling.
+* [Konrad's World Venture Project](http://worldventureproject.com/) - Konrad's Travel Blog
 
-</br>
+<!---
+* [The One Metric That Matters](http://leananalyticsbook.com/one-metric-that-matters/) - A discussion of possible OMTM's based on different products and businesses.
+* [How Google Sets Goals - OKRs (Video)](https://youtu.be/mJB83EZtAjc) - 20 minutes video by Rick Klau (Google Ventures Partner) that explains how the company uses Objectives and Key Results to set goals and measure performance
 
+###Extra:
+* [Google Analytics Academy](https://analyticsacademy.withgoogle.com/explorer) - Free videos on Google Analytics to get started.
+* [Mixpanel](https://mixpanel.com/) - One of the preferred tracking tools for Mobile
+* [Stanford Introduction to SQL course (Free!)](https://lagunita.stanford.edu/courses/DB/SQL/SelfPaced/courseware/ch-sql/seq-vid-introduction_to_sql/) - Free class with slides and videos to help you learn SQL.
+-->
 | |Quotes by Industry Influencers  |
 ---|---
-![Image of Reid Hoffman](https://github.com/idrmiller/PDM7/blob/master/imgs/RH_Photo.jpg) | _“If you are not embarrassed by the first version of your product, you’ve launched too late.”  **― Reid Hoffman, Founder of LinkedIn**_ 
+![Image of Reid Hoffman](http://cdni.wired.co.uk/620x413/a_c/1_620x413_28.jpg) | _“If you're not embarrassed by your first product, you launched too late.” </br> **― Reid Hoffman, CEO LinkedIN**_ 
