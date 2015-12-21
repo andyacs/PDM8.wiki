@@ -3,7 +3,7 @@
 * Project Timelines
 
 ###Class Slides
-* [Class Slides](https://github.com/idrmiller/PDM7/blob/master/slides/PDM%2013%20-%20Product%20Roadmap.pdf)
+* [Class Slides](https://github.com/andyacs/PDM8/blob/master/slides/Class%2012%20-%20Project%20Management.pdf)
 
 ###Homework
 * Create a 3 to 6 month (or iteration) product roadmap for your product.
