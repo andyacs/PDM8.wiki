@@ -1,6 +1,6 @@
-##Class 12: Product Roadmaps  
-* Product Roadmaps
-* Project Timelines
+##Class 12: Product Features and Specs
+* Product Specs
+* Project Management Fundamentals
 
 ###Class Slides
 * [Class Slides](https://github.com/andyacs/PDM8/blob/master/slides/Class%2012%20-%20Project%20Management.pdf)
